@@ -1,0 +1,30 @@
+*Mem_mux
+
+.SUBCKT Mem_mux s in1 in0 inv_out
+
+XU1 s in1 vout1 MAND
+
+XU2 s s_bar inverter
+
+XU3 s_bar in0 vout2 MAND 
+
+
+
+
+
+*XU4 vout1 inv_out1 inverter
+
+*XU5 vout2 inv_out2 inverter
+
+
+
+XU6  vout1 vout2 output MOR
+
+XU7 output inv_out inverter
+
+.lib erzhi.sub
+.lib MAND.sub
+.lib inverter.sub
+.lib MOR.sub
+
+.ends Mem_mux

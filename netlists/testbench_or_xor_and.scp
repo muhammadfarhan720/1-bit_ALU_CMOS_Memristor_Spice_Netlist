@@ -1,0 +1,13 @@
+*testbench_or_xor_and
+
+
+xu1  a b c_and c_or c_x  or_xor_and
+V1 a 0 PULSE(3 0 0 .001 .001 1 2 10)
+V2 b 0 PULSE(3 0 0 .001 .001 2 4 10)
+
+
+
+.tran 1s 10s
+.lib or_xor_and.sub
+.backanno
+.end

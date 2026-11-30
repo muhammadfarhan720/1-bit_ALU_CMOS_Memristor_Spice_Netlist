@@ -1,0 +1,23 @@
+
+* OR Gate
+XU1  N001 Vout erzhi
+XU2  N002 Vout erzhi
+
+*Vxxx n+ n- PULSE(V1 V2 Tdelay Trise Tfall Ton Tperiod Ncycles )
+
+V1 N001 GND PULSE(3 0 0 0 0 1 2 10)
+V2 N002 GND PULSE(3 0 0 0 0 2 4 10)
+
+
+*FLT2 MEM_KNOWM Ron=100 Roff=10000 Von=0.2 Voff=0.2 TAU=5E-10 x0=0
+
+
+*C1 Out GND 47f ic=0
+
+*R1 Out GND 1
+
+* Simulation & Libraries
+ .tran 1s 10s
+.lib erzhi.sub
+.backanno
+.end

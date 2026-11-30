@@ -1,0 +1,28 @@
+* RRAM-TAND Gate
+* Fig. 3 from "High-Density Memristor-CMOS Ternary Logic Family"
+* Netlist by Jason K. Eshraghian, University of Michigan
+
+*V3 N001 GND SINE( 0 1.3 1 0 0 0 0)
+
+* AND Gate
+XU1 Vout N001 erzhi
+XU2 Vout N002 erzhi
+
+*Vxxx n+ n- PULSE(V1 V2 Tdelay Trise Tfall Ton Tperiod Ncycles )
+
+V1 N001 GND PULSE(3 0 0 0 0 1 2 10)
+V2 N002 GND PULSE(3 0 0 0 0 2 4 10)
+
+
+*FLT2 MEM_KNOWM Ron=100 Roff=10000 Von=0.2 Voff=0.2 TAU=5E-10 x0=0
+
+
+*C1 Out GND 47f ic=0
+
+*R1 Out GND 1
+
+* Simulation & Libraries
+ .tran 1s 10s
+.lib erzhi.sub
+.backanno
+.end

@@ -1,0 +1,19 @@
+*testbench_four_to_one_mux
+
+XU1 s0 s1 in11 in10 in01 in00 out Mux_four_to_one
+
+
+
+V1 in11 GND PULSE(3 0 0 .001 .001 1 2 20)
+V2 in10 GND PULSE(3 0 0 .001 .001 2 4 20)
+
+V3 in01 GND PULSE(3 0 0 .001 .001 4 8 20)
+V4 in00 GND PULSE(3 0 0 .001 .001 8 16 20)
+V5 s0 GND 3
+V6 s1 GND 0
+
+.tran 1s 20s
+.lib Mux_four_to_one.sub
+
+.backanno
+.end

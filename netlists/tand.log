@@ -1,0 +1,24 @@
+Circuit: * RRAM-TAND Gate
+
+WARNING: Node FLT1 is floating and connected to current source G:U1:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node FLT2 is floating and connected to current source G:U2:X.  It's .op solution is defined solely by a .ic statement.
+
+Per .tran options, skipping operating point for transient analysis.
+
+Date: Sat Feb 13 19:16:36 2021
+Total elapsed time: 0.056 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 4155
+traniter = 4155
+tranpoints = 1879
+accept = 1659
+rejected = 220
+matrix size = 7
+fillins = 0
+solver = Normal
+Matrix Compiler1: 358 bytes object code size  0.1/0.0/[0.0]
+Matrix Compiler2: 491 bytes object code size  0.1/0.1/[0.1]
+

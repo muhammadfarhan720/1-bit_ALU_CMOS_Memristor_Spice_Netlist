@@ -1,0 +1,5 @@
+vin INPUT  0 DC 0 SIN(0 1 10k 0 0) AC 1 0 
+
+r1  1 0  5k
+
+.end 

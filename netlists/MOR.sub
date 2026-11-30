@@ -1,0 +1,13 @@
+* OR Gate subckt
+
+.SUBCKT MOR N001 N002 Vout
+
+XU1  N001 Vout erzhi
+XU2  N002 Vout erzhi
+
+*Vxxx n+ n- PULSE(V1 V2 Tdelay Trise Tfall Ton Tperiod Ncycles )
+
+
+.lib erzhi.sub
+
+.ends MOR

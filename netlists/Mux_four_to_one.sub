@@ -1,0 +1,14 @@
+* four to one MUX
+
+.SUBCKT Mux_four_to_one s0 s1 in11 in10 in01 in00 out
+
+
+
+XU1 s0 in11 in10 output1 Mem_mux
+XU2 s0 in01 in00 output2 Mem_mux
+XU3 s1 output1 output2 out Mem_mux
+
+
+.lib Mem_mux.sub
+
+.ends Mux_four_to_one

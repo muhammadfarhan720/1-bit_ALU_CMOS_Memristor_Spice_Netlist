@@ -1,0 +1,6 @@
+*abcd
+vin 1  0  SINE( 0 1 1000 0 0 0 10)
+
+r1  1 0  5k
+.tran 1ms 11ms
+.end

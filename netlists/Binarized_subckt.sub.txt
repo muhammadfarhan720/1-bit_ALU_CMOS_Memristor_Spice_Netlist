@@ -1,0 +1,31 @@
+* Knowm Mean Metastable Switch Memristor SPICE Model
+ 
+* Copyright Tim Molter Knowm Inc. 2017
+ 
+* Connections:
+* TE:  Top electrode
+* BE:  Bottom electrode
+
+ 
+.SUBCKT erzhi TE BE  
+ 
+* Ron:  Minimum device resistance=R1
+* Roff: Maximum device resistance=R0
+* Von:  Threshold voltage to turn device on
+* Voff: Threshold voltage to turn device off
+* TAU:  Time constant
+* T:    Temperature
+*Voff=0.27 Von=0.27 TAU=0.0001 T=298.5
+ 
+.params R1=100 R0=1000 X0=-2 
+.func dx(V,X)= IF(V>1.2,1/EXP(X-10),IF(V>-1.2,0,-1/EXP(-X-10))) 
+.func Rm(x) = IF(X<0,R0,R1)
+.func Gm(V,X)= V/Rm(X)
+
+Cx XSV 0 {1}
+.ic V(XSV)=X0
+
+Gx 0 XSV value = {dx(V(TE,BE),V(XSV,0))}
+Gm TE BE value = {Gm (V{TE,BE,V(XSV,0))}
+
+.ends erzhi 

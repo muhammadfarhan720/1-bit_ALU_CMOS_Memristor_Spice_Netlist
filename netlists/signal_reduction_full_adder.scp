@@ -1,0 +1,58 @@
+*signal_degrade_full_adder
+
+XU2 inA out_u2 inverter
+
+XU3 out_u2 inB out_u3 MAND
+
+XU1 inB out_u1 inverter
+
+XU4 out_u1 inA out_u4 MAND
+
+XU5 out_u3 out_u4 out_u5 MOR
+
+XU5_inv out_u5 out_u5_inv inverter
+
+
+XU6 inC out_u6 inverter
+
+
+XU9 out_u5_inv out_u6 out_u9 MOR
+
+XU8 out_u6 out_u5_inv out_u8 MAND
+
+XU7 out_u2 out_u1 out_u7 MOR
+
+XU10 out_u9 out_u10 inverter
+
+XU11 out_u7 out_u9 out_u11 MAND
+
+XU12 out_u8 out_u10 out_u12 MOR
+
+XU13 out_u11 cout inverter
+
+XU14 out_u12 S inverter
+
+
+
+
+
+
+
+
+VinA inA GND PULSE(3 0 0 .001 .001 2 4 10)
+VinB inB GND PULSE(3 0 0 .001 .001 1 2 10)
+Vc  inC GND PULSE (0 0 0 .001 .001 4 8 10)
+
+
+
+
+.tran 1s 10s
+
+.lib MAND.sub
+.lib MOR.sub
+.lib inverter.sub
+
+.backanno
+.end
+
+

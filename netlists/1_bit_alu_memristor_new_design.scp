@@ -1,0 +1,56 @@
+* 1_bit_ALU
+
+
+
+* MAND N001 N002 Vout
+* MOR N001 N002 Vout
+* or_xor_and  a  b  c_and  c_or  c_xor_buf
+* inverter in out
+* Mux_four_to_one s0 s1 in11 in10 in01 in00 out
+*inverter_mux s in1 in0 out_buf
+* Mem_mux s in1 in0 inv_out
+
+xorA op3 inA dummy_nand_A dummy_nor_A out_A or_xor_and
+xuxorB op2 inB dummy_nand_B dummy_nor_B out_B or_xor_and
+
+xu1 out_A out_B out_nand out_nor out_xor or_xor_and
+xu2 cin out_xor e_nand e_nor out_sum or_xor_and
+xu3 out_nand e_nand c_out_inv MAND
+xu4 c_out_inv c_out inverter
+
+*xu4 out_and out_and_inv inverter
+*xu5 out_and_inv out_and_buf inverter
+
+*xu6 out_or out_or_inv inverter
+*xu7 out_or_inv out_or_buf inverter
+
+
+*xumuxxor op3 out_xor dummy_nand_xor_xor dummy_nor_xor_xor out_xor_xor or_xor_and
+xumuxless_inv op3 Less out_sum  Mux_Less_inv Mem_mux
+xumuxless Mux_less_inv Mux_Less inverter
+
+xumuxoutput op0 op1  out_xor Mux_Less out_nor out_nand output Mux_four_to_one
+
+V1 inA 0 PULSE(3 0 0 .001 .001 1 2 10)
+V2 inB 0 PULSE(3 0 0 .001 .001 2 4 10)
+V3 cin 0 0
+V4 Less 0 0
+V5 op3 0 0
+V6 op2 0 0
+V7 op1 0 0
+V8 op0 0 0
+
+
+
+.tran 1s 10s
+.lib or_xor_and.sub
+.lib MAND.sub
+.lib MOR.sub
+.lib inverter.sub
+.lib inverter_mux.sub
+.lib Mem_mux.sub
+.lib Mux_four_to_one.sub
+.backanno
+.end
+
+

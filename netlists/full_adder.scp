@@ -1,0 +1,21 @@
+*full_adder_tri_gate
+
+
+xu1 a b d_and d_or d_xor  or_xor_and
+xu2 cin d_xor e_and e_or e_xor or_xor_and
+xu3 e_xor d_xor cout MOR
+
+
+V1 a 0 PULSE(3 0 0 .01 .001 1 2 10)
+V2 b 0 PULSE(3 0 0 .01 .001 2 4 10)
+V3 cin 0 PULSE(3 0 0 0 0 1 2 10)
+
+
+
+.tran 1s 10s
+.lib or_xor_and.sub
+.lib MOR.sub
+.backanno
+.end
+
+

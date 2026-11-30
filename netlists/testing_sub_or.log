@@ -1,0 +1,37 @@
+Circuit: *testing_or_sub
+
+Limiting rise time of source v2 to 0.2
+Limiting fall time of source v2 to 0.2
+Limiting rise time of source v1 to 0.1
+Limiting fall time of source v1 to 0.1
+WARNING: Node U1:U1:XSV is floating and connected to current source G:U1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node VOUT is floating and connected to current source G:U1:U2:M
+WARNING: Node U1:U2:XSV is floating and connected to current source G:U1:U2:X.  It's .op solution is defined solely by a .ic statement.
+
+Direct Newton iteration for .op point succeeded.
+Ignoring empty pin current: Ix(u1:te)
+Ignoring empty pin current: Ix(u1:be)
+Ignoring empty pin current: Ix(u2:te)
+Ignoring empty pin current: Ix(u2:be)
+Ignoring empty pin current: Ix(u1:te)
+Ignoring empty pin current: Ix(u1:be)
+Ignoring empty pin current: Ix(u2:te)
+Ignoring empty pin current: Ix(u2:be)
+
+Date: Sat Apr 24 22:09:55 2021
+Total elapsed time: 0.570 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 147611
+traniter = 147608
+tranpoints = 35393
+accept = 26789
+rejected = 8604
+matrix size = 7
+fillins = 0
+solver = Normal
+Matrix Compiler1: 250 bytes object code size  0.1/0.1/[0.0]
+Matrix Compiler2: 515 bytes object code size  0.1/0.1/[0.1]
+

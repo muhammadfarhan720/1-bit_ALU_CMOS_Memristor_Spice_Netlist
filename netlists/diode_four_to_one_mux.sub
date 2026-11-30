@@ -1,0 +1,18 @@
+*diode_four_to_one_mux 
+
+*.SUBCKT inverter_mux s in0 in1 out_buf
+*.SUBCKT Mem_mux s a b output
+
+
+.SUBCKT diode_four_to_one_mux s0 s1 In1 In2 In3 In4 out 
+
+XU1 s0 In1 In2 output1 inverter_mux
+
+
+XU2 s0 In3 In4 output2 inverter_mux
+XU3 s1 output1 output2 out inverter_mux
+
+
+.lib inverter_mux.sub
+
+.ends diode_four_to_one_mux

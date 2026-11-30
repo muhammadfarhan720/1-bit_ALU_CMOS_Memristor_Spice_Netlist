@@ -1,0 +1,885 @@
+Circuit: * 1_bit_ALU
+
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Error on line 309 : .model umuxoutput:u3:u8:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u3:u8:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u3:u7:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u3:u7:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u3:u6:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u3:u6:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u3:u5:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u3:u5:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u3:u2:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u3:u2:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u2:u8:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u2:u8:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u2:u7:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u2:u7:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u2:u6:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u2:u6:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u2:u5:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u2:u5:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u2:u2:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u2:u2:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u1:u8:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u1:u8:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u1:u7:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u1:u7:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u1:u6:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u1:u6:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u1:u5:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u1:u5:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 309 : .model umuxoutput:u1:u2:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 308 : .model umuxoutput:u1:u2:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 166 : .model umuxless:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 152 : .model umuxless:u3:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 151 : .model umuxless:u3:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 152 : .model umuxless:u2:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 151 : .model umuxless:u2:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 41 : .model umuxxor:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 40 : .model umuxxor:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model umuxxor:4:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model umuxxor:4:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model umuxxor:3:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model umuxxor:3:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 41 : .model u2:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 40 : .model u2:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model u2:4:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model u2:4:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model u2:3:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model u2:3:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 41 : .model u1:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 40 : .model u1:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model u1:4:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model u1:4:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model u1:3:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model u1:3:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 41 : .model uxorb:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 40 : .model uxorb:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model uxorb:4:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model uxorb:4:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model uxorb:3:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model uxorb:3:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 41 : .model uxora:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 40 : .model uxora:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model uxora:4:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model uxora:4:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+Error on line 100 : .model uxora:3:pmos pmos level = 49 lint = 3.e-08 tox = 4.2e-09 vth0 = -0.42 rdsw = 450 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 7.0000000e-08 nch= 5.9200000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0.00 xw= 0.00 binflag= 0 dwg= 0.00 dwb= 0.00 acm= 0 ldif=0.00 hdif=0.00 rsh= 0 rd= 0 rs= 0 rsc= 0 rdc= 0 k1= 0.5560000 k2= 0.00 k3= 0.00 dvt0= 11.2000000 dvt1= 0.7200000 dvt2= -1.0000000e-02 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 9.5000000e-08 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.0500000e+05 ua= -1.2000000e-10 ub= 1.0000000e-18 uc= -2.9999999e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 8.0000000e-03 a0= 2.1199999 keta= 2.9999999e-02 a1= 0.00 a2= 0.4000000 ags= -0.1000000 b0= 0.00 b1= 0.00 voff= -6.40000000e-02 nfactor= 1.4000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 8.5000000 etab= 0.00 dsub= 2.8000000 pclm= 2.0000000 pdiblc1= 0.1200000 pdiblc2= 8.0000000e-05 pdiblcb= 0.1450000 drout= 5.0000000e-02 pscbe1= 1.0000000e-20 pscbe2= 1.0000000e-20 pvag= -6.0000000e-02 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00138 mj= 1.05 pb= 1.24 cjsw= 1.44e-09 mjsw= 0.43 php= 0.841 cta= 0.00093
+	* Unrecognized parameter "binflag" -- ignored
+	* Unrecognized parameter "rsc" -- ignored
+	* Unrecognized parameter "rdc" -- ignored
+Error on line 99 : .model uxora:3:nmos nmos level = 49 lint = 4.e-08 tox = 4.e-09 vth0 = 0.3999 rdsw = 250 lmin=1.8e-7 lmax=1.8e-7 wmin=1.8e-7 wmax=1.0e-4 tref=27.0 version =3.1 xj= 6.0000000e-08 nch= 5.9500000e+17 lln= 1.0000000 lwn= 1.0000000 wln= 0.00 wwn= 0.00 ll= 0.00 lw= 0.00 lwl= 0.00 wint= 0.00 wl= 0.00 ww= 0.00 wwl= 0.00 mobmod= 1 binunit= 2 xl= 0 xw= 0 binflag= 0 dwg= 0.00 dwb= 0.00 k1= 0.5613000 k2= 1.0000000e-02 k3= 0.00 dvt0= 8.0000000 dvt1= 0.7500000 dvt2= 8.0000000e-03 dvt0w= 0.00 dvt1w= 0.00 dvt2w= 0.00 nlx= 1.6500000e-07 w0= 0.00 k3b= 0.00 ngate= 5.0000000e+20 vsat= 1.3800000e+05 ua= -7.0000000e-10 ub= 3.5000000e-18 uc= -5.2500000e-11 prwb= 0.00 prwg= 0.00 wr= 1.0000000 u0= 3.5000000e-02 a0= 1.1000000 keta= 4.0000000e-02 a1= 0.00 a2= 1.0000000 ags= -1.0000000e-02 b0= 0.00 b1= 0.00 voff= -0.12350000 nfactor= 0.9000000 cit= 0.00 cdsc= 0.00 cdscb= 0.00 cdscd= 0.00 eta0= 0.2200000 etab= 0.00 dsub= 0.8000000 pclm= 5.0000000e-02 pdiblc1= 1.2000000e-02 pdiblc2= 7.5000000e-03 pdiblcb= -1.3500000e-02 drout= 1.7999999e-02 pscbe1= 8.6600000e+08 pscbe2= 1.0000000e-20 pvag= -0.2800000 delta= 1.0000000e-02 alpha0= 0.00 beta0= 30.0000000 kt1= -0.3700000 kt2= -4.0000000e-02 at= 5.5000000e+04 ute= -1.4800000 ua1= 9.5829000e-10 ub1= -3.3473000e-19 uc1= 0.00 kt1l= 4.0000000e-09 prt= 0.00 cj= 0.00365 mj= 0.54 pb= 0.982 cjsw= 7.9e-10 mjsw= 0.31 php= 0.841 cta= 0 ctp= 0 pta= 0 ptp= 0 js=1.50e-08 jsw=2.50e-13 n=1.0 xti=3.0 cgdo=2.786e-10 cgso=2.786e-10 cgbo=0.0e+00 capmod= 2 nqsmod= 0 elm= 5 xpart= 1 cgsl= 1.6e-10 cgdl= 1.6e-10 ckappa= 2.886 cf= 1.069e-10 clc= 0.0000001 cle= 0.6 dlc= 4e-08 dwc= 0 vfbcv= -1
+	* Unrecognized parameter "binflag" -- ignored
+WARNING: Node UXORA:1:U1:XSV is floating and connected to current source G:UXORA:1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node DUMMY_AND_A is floating and connected to current source G:UXORA:1:U2:M
+WARNING: Node UXORA:1:U2:XSV is floating and connected to current source G:UXORA:1:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UXORA:2:U1:XSV is floating and connected to current source G:UXORA:2:U1:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UXORA:2:U2:XSV is floating and connected to current source G:UXORA:2:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UXORB:1:U1:XSV is floating and connected to current source G:UXORB:1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node DUMMY_AND_B is floating and connected to current source G:UXORB:1:U2:M
+WARNING: Node UXORB:1:U2:XSV is floating and connected to current source G:UXORB:1:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UXORB:2:U1:XSV is floating and connected to current source G:UXORB:2:U1:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UXORB:2:U2:XSV is floating and connected to current source G:UXORB:2:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node U1:1:U1:XSV is floating and connected to current source G:U1:1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node OUT_AND is floating and connected to current source G:UMUXOUTPUT:U1:U1:U2:M
+WARNING: Node U1:1:U2:XSV is floating and connected to current source G:U1:1:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node U1:2:U1:XSV is floating and connected to current source G:U1:2:U1:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node U1:2:U2:XSV is floating and connected to current source G:U1:2:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node U2:1:U1:XSV is floating and connected to current source G:U2:1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node E_AND is floating and connected to current source G:U2:1:U2:M
+WARNING: Node U2:1:U2:XSV is floating and connected to current source G:U2:1:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node U2:2:U1:XSV is floating and connected to current source G:U2:2:U1:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node U2:2:U2:XSV is floating and connected to current source G:U2:2:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node U3:U1:XSV is floating and connected to current source G:U3:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node C_OUT is floating and connected to current source G:U3:U2:M
+WARNING: Node U3:U2:XSV is floating and connected to current source G:U3:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXXOR:1:U1:XSV is floating and connected to current source G:UMUXXOR:1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node DUMMY_AND_XOR_XOR is floating and connected to current source G:UMUXXOR:1:U2:M
+WARNING: Node UMUXXOR:1:U2:XSV is floating and connected to current source G:UMUXXOR:1:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXXOR:2:U1:XSV is floating and connected to current source G:UMUXXOR:2:U1:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXXOR:2:U2:XSV is floating and connected to current source G:UMUXXOR:2:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXLESS:U1:XSV is floating and connected to current source G:UMUXLESS:U1:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXLESS:U2:XSV is floating and connected to current source G:UMUXLESS:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U1:U1:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U1:U1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node UMUXOUTPUT:U1:VOUT1 is floating and connected to current source G:UMUXOUTPUT:U1:U1:U2:M
+WARNING: Node UMUXOUTPUT:U1:U1:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U1:U1:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U1:U3:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U1:U3:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node UMUXOUTPUT:U1:VOUT2 is floating and connected to current source G:UMUXOUTPUT:U1:U3:U2:M
+WARNING: Node UMUXOUTPUT:U1:U3:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U1:U3:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U1:U4:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U1:U4:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node UMUXOUTPUT:OUTPUT1 is floating and connected to current source G:UMUXOUTPUT:U3:U1:U2:M
+WARNING: Node UMUXOUTPUT:U1:U4:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U1:U4:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U2:U1:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U2:U1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node UMUXOUTPUT:U2:VOUT1 is floating and connected to current source G:UMUXOUTPUT:U2:U1:U2:M
+WARNING: Node UMUXOUTPUT:U2:U1:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U2:U1:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U2:U3:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U2:U3:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node UMUXOUTPUT:U2:VOUT2 is floating and connected to current source G:UMUXOUTPUT:U2:U3:U2:M
+WARNING: Node UMUXOUTPUT:U2:U3:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U2:U3:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U2:U4:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U2:U4:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node UMUXOUTPUT:OUTPUT2 is floating and connected to current source G:UMUXOUTPUT:U3:U3:U2:M
+WARNING: Node UMUXOUTPUT:U2:U4:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U2:U4:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U3:U1:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U3:U1:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node UMUXOUTPUT:U3:VOUT1 is floating and connected to current source G:UMUXOUTPUT:U3:U1:U2:M
+WARNING: Node UMUXOUTPUT:U3:U1:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U3:U1:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U3:U3:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U3:U3:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node UMUXOUTPUT:U3:VOUT2 is floating and connected to current source G:UMUXOUTPUT:U3:U3:U2:M
+WARNING: Node UMUXOUTPUT:U3:U3:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U3:U3:U2:X.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node UMUXOUTPUT:U3:U4:U1:XSV is floating and connected to current source G:UMUXOUTPUT:U3:U4:U1:X.  It's .op solution is defined solely by a .ic statement.
+ERROR: Node OUTPUT is floating and connected to current source G:UMUXOUTPUT:U3:U4:U2:M
+WARNING: Node UMUXOUTPUT:U3:U4:U2:XSV is floating and connected to current source G:UMUXOUTPUT:U3:U4:U2:X.  It's .op solution is defined solely by a .ic statement.
+
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Direct Newton iteration for .op point succeeded.
+Ignoring empty pin current: Ix(u1:te)
+Ignoring empty pin current: Ix(u1:be)
+Ignoring empty pin current: Ix(u2:te)
+Ignoring empty pin current: Ix(u2:be)
+Ignoring empty pin current: Ix(u3:n001)
+Ignoring empty pin current: Ix(u3:n002)
+Ignoring empty pin current: Ix(u3:vout)
+Ignoring empty pin current: Ix(u5:in)
+Ignoring empty pin current: Ix(u5:out)
+Ignoring empty pin current: Ix(u6:in)
+Ignoring empty pin current: Ix(u6:out)
+Ignoring empty pin current: Ix(u7:in)
+Ignoring empty pin current: Ix(u7:out)
+Ignoring empty pin current: Ix(u8:in)
+Ignoring empty pin current: Ix(u8:out)
+Ignoring empty pin current: Ix(u4:n001)
+Ignoring empty pin current: Ix(u4:n002)
+Ignoring empty pin current: Ix(u4:vout)
+Ignoring empty pin current: Ix(1:n001)
+Ignoring empty pin current: Ix(1:n002)
+Ignoring empty pin current: Ix(1:vout)
+Ignoring empty pin current: Ix(2:n001)
+Ignoring empty pin current: Ix(2:n002)
+Ignoring empty pin current: Ix(2:vout)
+Ignoring empty pin current: Ix(3:in)
+Ignoring empty pin current: Ix(3:out)
+Ignoring empty pin current: Ix(4:in)
+Ignoring empty pin current: Ix(4:out)
+Ignoring empty pin current: Ix(uxora:a)
+Ignoring empty pin current: Ix(uxora:b)
+Ignoring empty pin current: Ix(uxora:c_xor_buf)
+Ignoring empty pin current: Ix(uxorb:a)
+Ignoring empty pin current: Ix(uxorb:b)
+Ignoring empty pin current: Ix(uxorb:c_xor_buf)
+Ignoring empty pin current: Ix(umuxxor:a)
+Ignoring empty pin current: Ix(umuxxor:b)
+Ignoring empty pin current: Ix(umuxxor:c_xor_buf)
+Ignoring empty pin current: Ix(umuxless:in0)
+Ignoring empty pin current: Ix(umuxless:out_buf)
+Ignoring empty pin current: Ix(umuxoutput:s1)
+Ignoring empty pin current: Ix(umuxoutput:s2)
+Ignoring empty pin current: Ix(umuxoutput:a)
+Ignoring empty pin current: Ix(umuxoutput:b)
+Ignoring empty pin current: Ix(umuxoutput:c)
+Ignoring empty pin current: Ix(umuxoutput:d)
+Ignoring empty pin current: Ix(umuxoutput:out)
+Ignoring empty pin current: Ix(u1:te)
+Ignoring empty pin current: Ix(u1:be)
+Ignoring empty pin current: Ix(u2:te)
+Ignoring empty pin current: Ix(u2:be)
+Ignoring empty pin current: Ix(u3:n001)
+Ignoring empty pin current: Ix(u3:n002)
+Ignoring empty pin current: Ix(u3:vout)
+Ignoring empty pin current: Ix(u5:in)
+Ignoring empty pin current: Ix(u5:out)
+Ignoring empty pin current: Ix(u6:in)
+Ignoring empty pin current: Ix(u6:out)
+Ignoring empty pin current: Ix(u7:in)
+Ignoring empty pin current: Ix(u7:out)
+Ignoring empty pin current: Ix(u8:in)
+Ignoring empty pin current: Ix(u8:out)
+Ignoring empty pin current: Ix(u4:n001)
+Ignoring empty pin current: Ix(u4:n002)
+Ignoring empty pin current: Ix(u4:vout)
+Ignoring empty pin current: Ix(1:n001)
+Ignoring empty pin current: Ix(1:n002)
+Ignoring empty pin current: Ix(1:vout)
+Ignoring empty pin current: Ix(2:n001)
+Ignoring empty pin current: Ix(2:n002)
+Ignoring empty pin current: Ix(2:vout)
+Ignoring empty pin current: Ix(3:in)
+Ignoring empty pin current: Ix(3:out)
+Ignoring empty pin current: Ix(4:in)
+Ignoring empty pin current: Ix(4:out)
+Ignoring empty pin current: Ix(uxora:a)
+Ignoring empty pin current: Ix(uxora:b)
+Ignoring empty pin current: Ix(uxora:c_xor_buf)
+Ignoring empty pin current: Ix(uxorb:a)
+Ignoring empty pin current: Ix(uxorb:b)
+Ignoring empty pin current: Ix(uxorb:c_xor_buf)
+Ignoring empty pin current: Ix(umuxxor:a)
+Ignoring empty pin current: Ix(umuxxor:b)
+Ignoring empty pin current: Ix(umuxxor:c_xor_buf)
+Ignoring empty pin current: Ix(umuxless:in0)
+Ignoring empty pin current: Ix(umuxless:out_buf)
+Ignoring empty pin current: Ix(umuxoutput:s1)
+Ignoring empty pin current: Ix(umuxoutput:s2)
+Ignoring empty pin current: Ix(umuxoutput:a)
+Ignoring empty pin current: Ix(umuxoutput:b)
+Ignoring empty pin current: Ix(umuxoutput:c)
+Ignoring empty pin current: Ix(umuxoutput:d)
+Ignoring empty pin current: Ix(umuxoutput:out)
+
+Date: Thu Apr 08 22:07:43 2021
+Total elapsed time: 20.461 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 102038
+traniter = 102022
+tranpoints = 24636
+accept = 18724
+rejected = 5912
+matrix size = 167
+fillins = 66
+solver = Normal
+Thread vector: 196.5/144.9[4] 22.9/28.7[1] 18.0/12.1[4] 1.4/2.4[1]  2592/500
+Matrix Compiler1:     744 opcodes  6.6/[3.2]/5.5
+Matrix Compiler2:    1223 opcodes

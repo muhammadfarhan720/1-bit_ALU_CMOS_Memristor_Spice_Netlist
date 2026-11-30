@@ -1,0 +1,15 @@
+*testbench_Mem_mux
+
+XU1 s a b output Mem_mux
+
+
+
+V1 a GND PULSE(3 0 0 .001 .001 1 2 10)
+V2 b GND PULSE(3 0 0 .001 .001 2 4 10)
+V3 s GND 3
+
+.tran 1s 10s
+.lib Mem_mux.sub
+
+.backanno
+.end

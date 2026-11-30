@@ -1,0 +1,16 @@
+*testbench_inverter_mux
+xu1 s in0 in1 output inverter_mux
+
+
+
+Vin0 in0 GND PULSE(1.5 0 0 .01 .01 1 2 10)
+Vin1 in1 GND PULSE(1.5 0 0 .01 .01 2 4 10)
+Vs s GND   0
+
+
+
+.tran 1s 10s
+.lib inverter_mux.sub
+.lib inverter.sub
+.backanno
+.end

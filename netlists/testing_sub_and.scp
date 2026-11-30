@@ -1,0 +1,12 @@
+*testing_and_sub
+
+xu1 N1 N2 Vout  MAND
+
+V1 N1 GND PULSE(3 0 0 .0001 .0001 1 2 10)
+V2 N2 GND PULSE(3 0 0 .0001 .0001 2 4 10)
+
+
+.tran 1s 10s
+.lib MAND.sub
+.backanno
+.end

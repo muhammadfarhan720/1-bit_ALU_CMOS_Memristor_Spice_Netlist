@@ -1,0 +1,17 @@
+Circuit: *testing_and_sub
+
+WARNING: Less than two connections to node U1:U1:FLUX.  This node is used by E:U1:U1:FLUX.
+WARNING: Less than two connections to node U1:U1:CHARGE.  This node is used by E:U1:U1:CHARGE.
+WARNING: Less than two connections to node U1:U2:FLUX.  This node is used by E:U1:U2:FLUX.
+WARNING: Less than two connections to node U1:U2:CHARGE.  This node is used by E:U1:U2:CHARGE.
+Direct Newton iteration for .op point succeeded.
+Ignoring empty pin current: Ix(u1:minuste)
+Ignoring empty pin current: Ix(u1:plusbe)
+Ignoring empty pin current: Ix(u2:minuste)
+Ignoring empty pin current: Ix(u2:plusbe)
+Ignoring empty pin current: Ix(u1:minuste)
+Ignoring empty pin current: Ix(u1:plusbe)
+Ignoring empty pin current: Ix(u2:minuste)
+Ignoring empty pin current: Ix(u2:plusbe)
+Heightened Def Con from 1.99696 ++++++++++++++++++++++++++++++++++++++++++++++++++Fatal Error: Analysis:  Time step too small; time = 1.99696, timestep = 3.10735e-016: trouble with node "u1:u1:aux"
+

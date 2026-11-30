@@ -1,0 +1,18 @@
+* AND Gate subckt
+
+.SUBCKT MAND N001 N002 Vout
+
+XU1 Vout N001 erzhi
+XU2 Vout N002 erzhi
+
+*Vxxx n+ n- PULSE(V1 V2 Tdelay Trise Tfall Ton Tperiod Ncycles )
+
+V1 N001 GND PULSE(3 0 0 0 0 1 2 10)
+V2 N002 GND PULSE(3 0 0 0 0 2 4 10)
+
+
+
+
+.lib erzhi.sub
+
+.ends MAND
