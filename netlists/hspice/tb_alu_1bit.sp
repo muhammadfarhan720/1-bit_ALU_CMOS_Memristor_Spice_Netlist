@@ -10,7 +10,7 @@
 * Datapath (from the netlist):
 *   out_A = op3 xor inA      out_B = op2 xor inB        (operand inversion)
 *   out_nand/out_nor/out_xor = NAND/NOR/XOR(out_A,out_B)
-*   out_sum = cin xor out_xor                         c_out = AB' + cin*(A' xor B')
+*   out_sum = cin xor out_xor                         c_out = A1*B1 + cin*(A1 xor B1), A1=out_A B1=out_B
 *   Mux_Less = op3 ? Less : out_sum
 *   output  = Mux_four_to_one(s0=op0, s1=op1, in11=out_xor, in10=Mux_Less, in01=out_nor, in00=out_nand)
 * i.e. op1 op0 = 00 NAND | 01 NOR | 10 SUM/SLT | 11 XOR, and op3/op2 invert A/B.
