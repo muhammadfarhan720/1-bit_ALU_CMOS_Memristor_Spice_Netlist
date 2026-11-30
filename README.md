@@ -1,8 +1,8 @@
 # Hybrid Memristor–CMOS 1-bit ALU — Hierarchical SPICE Netlist Design & Circuit-Level Verification
 
-This repository contains the LTspice netlists, testbenches and simulation outputs for a 1-bit Arithmetic Logic Unit built from memristor ratioed logic (MRL) gates combined with CMOS inverters, pass transistors and multiplexers. The design is organised as a bottom-up `.SUBCKT` hierarchy: a custom binarized memristor model, two-memristor AND/OR gates, a NAND/NOR/XOR block, 2:1 and 4:1 multiplexers, and the 1-bit ALU that supports nine operations and cascades to N bits. Each level was verified in transient simulation before being instantiated at the next level. The design iterations (52 to 42 memristors) are preserved as separate netlists.
+This repository contains the SPICE netlists, testbenches and simulation outputs for a 1-bit Arithmetic Logic Unit built from memristor ratioed logic (MRL) gates combined with CMOS inverters, pass transistors and multiplexers. The design is organised as a bottom-up `.SUBCKT` hierarchy: a custom binarized memristor model, two-memristor AND/OR gates, a NAND/NOR/XOR block, 2:1 and 4:1 multiplexers, and the 1-bit ALU that supports nine operations and cascades to N bits. Each level was verified in transient simulation before being instantiated at the next level. The design iterations (52 to 42 memristors) are preserved as separate netlists.
 
-Tool: LTspice XVII · CMOS: 180 nm PTM BSIM3 (Level 49) · Paper: [TechRxiv preprint](https://doi.org/10.36227/techrxiv.16587461.v1) · Authors: Muhammad Farhan Azmine, Urmi Debnath, Yeasir Arafat (BUET), 2021.
+Tool: SPICE · CMOS: 180 nm PTM BSIM3 (Level 49) · Paper: [TechRxiv preprint](https://doi.org/10.36227/techrxiv.16587461.v1) · Authors: Muhammad Farhan Azmine, Urmi Debnath, Yeasir Arafat (BUET), 2021.
 
 ## Contents
 
@@ -60,7 +60,7 @@ graph BT
     ALU -- "x4" --> ALU4
 ```
 
-All netlists, testbenches and LTspice outputs live in [`netlists/`](netlists/).
+All netlists, testbenches and simulator outputs live in [`netlists/`](netlists/).
 
 | Block | Subcircuit file | Ports | Memristors | MOSFETs | Function |
 |---|---|---|---|---|---|
@@ -133,7 +133,7 @@ Gm TE BE value = {Gm (V(TE,BE),V(XSV,0))}
 
 > **Note** (parameter note): the paper's reported results use R_ON = 100 kΩ, R_OFF = 10 MΩ, a ±0.2 V threshold and 1.8 V logic. The archived development netlists in this repository (Feb–Apr 2021) use R_ON = 10 kΩ, R_OFF = 1 MΩ, a ±1.2 V threshold, 3 V input pulses and a 5 V inverter supply. Edit the `.params` and the sources to reproduce the paper configuration.
 
-Other device models were evaluated during development. These included a Knowm Mean-Metastable-Switch model (`Binarized_subckt.sub`) and a flux–charge model. One flux–charge run (`testing_sub_and.log`) aborted with the LTspice error "Time step too small". That failure motivated the simpler threshold (binarized) model with clean HRS/LRS states. Every gate, block and ALU run that used it completed.
+Other device models were evaluated during development. These included a Knowm Mean-Metastable-Switch model (`Binarized_subckt.sub`) and a flux–charge model. One flux–charge run (`testing_sub_and.log`) aborted with the SPICE error "Time step too small". That failure motivated the simpler threshold (binarized) model with clean HRS/LRS states. Every gate, block and ALU run that used it completed.
 
 ## Verification methodology
 
@@ -164,7 +164,7 @@ Memristor-ratioed stages degrade logic levels when cascaded. Every MRL gate is t
 
 Outputs were checked by inspecting waveforms against the expected truth tables. The testbenches do not contain automated `.meas` checks or self-checking assertions.
 
-### Simulation statistics (from LTspice logs)
+### Simulation statistics (from SPICE logs)
 
 | Testbench | Memristors | Matrix size | Sim time |
 |---|---|---|---|
@@ -283,16 +283,17 @@ As reported in the paper, the worst-case propagation delay of the hybrid ALU is 
 
 ## How to run
 
-1. Install LTspice (XVII or later).
-2. Clone the repository:
+1. Clone the repository:
    ```bash
    git clone https://github.com/muhammadfarhan720/1-bit_ALU_CMOS_Memristor_Spice_Netlist.git
    ```
-3. Open any `.scp` or `.sp` netlist in LTspice with File > Open (set the file type to "All files"). Open it from the `netlists/` folder so that the `.lib` includes resolve relatively.
-4. Click Run.
-5. Probe the nodes of interest, for example `V(ina)`, `V(inb)` and `V(output)` for the ALU testbench.
+2. Open a netlist (`.scp`/`.sp`) from `netlists/` in a SPICE simulator so that the `.lib` includes resolve relatively.
+3. Run the transient analysis.
+4. Probe the nodes of interest, for example `V(ina)`, `V(inb)` and `V(output)` for the ALU testbench.
 
-The `.raw`, `.op.raw`, `.log` and `.plt` files are LTspice outputs from earlier runs and are kept for reference. They are regenerated when a netlist is re-run.
+The `.raw`, `.op.raw`, `.log` and `.plt` files are simulator outputs from earlier runs and are kept for reference. They are regenerated when a netlist is re-run.
+
+HSPICE-syntax versions of the model, subcircuits and testbenches (with `.measure` checks) are in [`netlists/hspice/`](netlists/hspice/).
 
 ## Repository structure
 
@@ -301,7 +302,7 @@ The `.raw`, `.op.raw`, `.log` and `.plt` files are LTspice outputs from earlier 
 ├── README.md
 ├── docs/
 │   └── figures/                         Figures and tables from the preprint (fig03 ... fig15, table1 ... table3)
-└── netlists/                         SPICE netlists, testbenches, LTspice outputs
+└── netlists/                         SPICE netlists, testbenches, simulator outputs
     ├── erzhi.sub                    Binarized memristor model (used by the final design)
     ├── Binarized_subckt.sub         Knowm Mean-Metastable-Switch model (evaluated, not used)
     ├── MAND.sub, MOR.sub            MRL AND / OR gates
@@ -316,7 +317,7 @@ The `.raw`, `.op.raw`, `.log` and `.plt` files are LTspice outputs from earlier 
     ├── 1_bit_alu_memristor_new_design.scp    Final 1-bit ALU
     ├── 1_bit_ALU_memristor_notepad.scp       ALU rev. B
     ├── 1_bit_ALU_memristor_google_drive.scp  ALU rev. A
-    └── *.raw, *.log, *.plt          LTspice outputs
+    └── *.raw, *.log, *.plt          Simulator outputs
 ```
 
 Exploratory files: `and.sp`, `true_test*.txt` and `inverter_pti.scp` are exploratory ternary-logic and device experiments adapted from J. K. Eshraghian et al., "High-Density Memristor-CMOS Ternary Logic Family". Credit for the underlying work belongs to those authors.
