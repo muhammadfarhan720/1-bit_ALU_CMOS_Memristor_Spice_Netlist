@@ -2,7 +2,7 @@
 
 This repository contains the SPICE netlists, testbenches and simulation outputs for a 1-bit Arithmetic Logic Unit built from memristor ratioed logic (MRL) gates combined with CMOS inverters, pass transistors and multiplexers. The design is organised as a bottom-up `.SUBCKT` hierarchy: a custom binarized memristor model, two-memristor AND/OR gates, a NAND/NOR/XOR block, 2:1 and 4:1 multiplexers, and the 1-bit ALU that supports nine operations and cascades to N bits. Each level was verified in transient simulation before being instantiated at the next level. The design iterations (52 to 42 memristors) are preserved as separate netlists.
 
-Tool: SPICE · CMOS: 180 nm PTM BSIM3 (Level 49) · Paper: [TechRxiv preprint](https://doi.org/10.36227/techrxiv.16587461.v1) · Authors: Muhammad Farhan Azmine, Urmi Debnath, Yeasir Arafat (BUET), 2021.
+Tool: SPICE · CMOS: 180 nm PTM BSIM3 (Level 49) · Paper: [An Advanced 1-bit Arithmetic Logic Unit (ALU) with Hybrid Memristor-CMOS Architecture](https://doi.org/10.36227/techrxiv.16587461.v1) (TechRxiv preprint) · Authors: Muhammad Farhan Azmine, Urmi Debnath, Yeasir Arafat (BUET), 2021.
 
 ## Contents
 
